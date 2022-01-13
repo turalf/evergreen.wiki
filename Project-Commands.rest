@@ -628,15 +628,14 @@ Parameters:
  
 -  ``key_id``: the id of the key needs to be used for signing
 -  ``secret``: secret associated with the key
--  ``service_url``: url of the signing service
--  ``client_binary``: path to the client binary, if not local value is used - /usr/local/bin/macnotary
+-  ``service_url``: url of the signing and notarization service
+-  ``client_binary``: path to the client binary, if not given this value is used - /usr/local/bin/macnotary
 -  ``local_zip_file``: the local zip file contains the list of artifacts for signing 
 -  ``artifact_type``: the type of the artifact. Either binary or app
 -  ``entitlements_file``: path to the local entitlements file to be used during signing
 -  ``verify``: boolean param defines whether the signing/notarization should be verified. Only supported on macOS
 -  ``notarize``: boolean param defines whether notarization should be performed after signing
 -  ``bundle_id``: bundle id used during notarization
--  ``notarize``: boolean param defines whether notarization should be performed after signing
 -  ``build_variants``: list of buildvariants to run the command for, if missing/empty will run for all
 -  ``working_directory``: task directory 
 

@@ -604,8 +604,9 @@ Parameters:
 mac.sign
 ^^^^^^
 
-``mac.sign`` signs and/or notarizes the mac OS artifacts.
-This command is maintained by BUILD team.
+``mac.sign`` signs and/or notarizes the mac OS artifacts. It calls internal macOS signing and notarization service.
+
+**Note**: This command is maintained by BUILD team.
 
 .. code:: yaml
 

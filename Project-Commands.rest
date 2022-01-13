@@ -631,6 +631,7 @@ Parameters:
 -  ``service_url``: url of the signing and notarization service
 -  ``client_binary``: path to the client binary, if not given this value is used - /usr/local/bin/macnotary
 -  ``local_zip_file``: the local zip file contains the list of artifacts for signing 
+-  ``output_zip_file``: local path to the file returned by service
 -  ``artifact_type``: the type of the artifact. Either binary or app
 -  ``entitlements_file``: path to the local entitlements file to be used during signing
 -  ``verify``: boolean param defines whether the signing/notarization should be verified. Only supported on macOS

@@ -649,6 +649,45 @@ Parameters:
 
 -  ``file``: filename to read the expansions from
 
+mac.sign
+^^^^^^
+
+``mac.sign`` signs and/or notarizes the mac OS artifacts.
+
+.. code:: yaml
+
+   - command: mac.sign
+     params:
+       key_id: ${key_id}
+       secret: ${secret}
+       service_url: ${service_url}
+       client_binary: ${client_binary}
+       local_zip_file: ${local_zip_file}
+       output_zip_file: ${output_zip_file}
+       artifact_type: ${artifact_type}
+       entitlements_file: ${entitlements_file}
+       verify: ${verify}
+       notarize: ${notarize}
+       bundle_id: ${bundle_id}
+       build_variants: ${build_variants}
+       working_directory: ${working_directory}
+
+Parameters:
+ 
+-  ``key_id``: the id of the key needs to be used for signing
+-  ``secret``: secret associated with the key
+-  ``service_url``: url of the signing service
+-  ``client_binary``: path to the client binary, if not local value is used - /usr/local/bin/macnotary
+-  ``local_zip_file``: the local zip file contains the list of artifacts for signing 
+-  ``artifact_type``: the type of the artifact. Either binary or app
+-  ``entitlements_file``: path to the local entitlements file to be used during signing
+-  ``verify``: boolean param defines whether the signing/notarization should be verified. Only supported on macOS
+-  ``notarize``: boolean param defines whether notarization should be performed after signing
+-  ``bundle_id``: bundle id used during notarization
+-  ``notarize``: boolean param defines whether notarization should be performed after signing
+-  ``build_variants``: list of buildvariants to run the command for, if missing/empty will run for all
+-  ``working_directory``: task directory 
+
 s3.get
 ^^^^^^
 
